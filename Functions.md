@@ -1,12 +1,18 @@
-# addPage(string $name, function  $cb) : string
+# How do I add a page?
 
-Add a page to the machine. The function will return an array with the following keys
+    $machine->addPage("/", function() {
+        return [
+            "template" => "page.php",
+            "data" => [
+                "content" => "Hello world!"
+            ]
+        ];
+     });
 
-- **template**: string The template file name
 
-- **data**: array An array of variables to be used in the template
+# How do I set a theme template?
 
-# setTemplate(string  $template_name) : void
+    $machine->setTemplate("templatename");
 
-Set the template directory. Defaults to: "default".
+
 
